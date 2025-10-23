@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aniversariantes do Mês</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🎂 Aniversariantes do Mês</h1>
+  
+  <div class="container">
+    <label for="nome">Nome:</label>
+    <input type="text" id="nome" placeholder="Digite o nome">
+
+    <label for="dia">Dia:</label>
+    <input type="number" id="dia" min="1" max="31" placeholder="Dia">
+
+    <label for="mes">Mês:</label>
+    <select id="mes">
+      <option value="">Selecione o mês</option>
+      <option value="Janeiro">Janeiro</option>
+      <option value="Fevereiro">Fevereiro</option>
+      <option value="Março">Março</option>
+      <option value="Abril">Abril</option>
+      <option value="Maio">Maio</option>
+      <option value="Junho">Junho</option>
+      <option value="Julho">Julho</option>
+      <option value="Agosto">Agosto</option>
+      <option value="Setembro">Setembro</option>
+      <option value="Outubro">Outubro</option>
+      <option value="Novembro">Novembro</option>
+      <option value="Dezembro">Dezembro</option>
+    </select>
+
+    <label for="ano">Ano:</label>
+    <input type="number" id="ano" min="1900" max="2100" placeholder="Ano">
+
+    <button onclick="cadastrar()">Cadastrar</button>
+
+    <div class="busca">
+      <input type="text" id="filtroNome" placeholder="Buscar por nome...">
+      <select id="filtroMes">
+        <option value="">Todos os meses</option>
+        <option value="Janeiro">Janeiro</option>
+        <option value="Fevereiro">Fevereiro</option>
+        <option value="Março">Março</option>
+        <option value="Abril">Abril</option>
+        <option value="Maio">Maio</option>
+        <option value="Junho">Junho</option>
+        <option value="Julho">Julho</option>
+        <option value="Agosto">Agosto</option>
+        <option value="Setembro">Setembro</option>
+        <option value="Outubro">Outubro</option>
+        <option value="Novembro">Novembro</option>
+        <option value="Dezembro">Dezembro</option>
+      </select>
+      <button onclick="filtrar()">Buscar</button>
+    </div>
+
+    <div id="lista" class="lista"></div>
+
+    <div class="grafico-container">
+      <h3>📊 Aniversariantes por Mês</h3>
+      <canvas id="graficoMeses"></canvas>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 – Desenvolvido por Bruno Masim
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
